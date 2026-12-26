@@ -1,0 +1,42 @@
+[
+  {
+    "time": "2026-12-26T15:05:40",
+    "results": [
+      {
+        "name": "Disk space (.)",
+        "status": "OK",
+        "detail": "94.0% free (minimum 15%)"
+      },
+      {
+        "name": "Folder size (.)",
+        "status": "OK",
+        "detail": "18.6 KB (limit 500.0 MB)"
+      },
+      {
+        "name": "Largest file (.)",
+        "status": "OK",
+        "detail": "checks.cpython-315.pyc is 5.0 KB"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26T15:07:05",
+    "results": [
+      {
+        "name": "Disk space (.)",
+        "status": "FAIL",
+        "detail": "94.0% free (minimum 101%)"
+      },
+      {
+        "name": "Folder size (.)",
+        "status": "OK",
+        "detail": "19.0 KB (limit 500.0 MB)"
+      },
+      {
+        "name": "Largest file (.)",
+        "status": "OK",
+        "detail": "checks.cpython-315.pyc is 5.0 KB"
+      }
+    ]
+  }
+]
